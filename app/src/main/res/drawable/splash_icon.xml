@@ -1,0 +1,11 @@
+<inset xmlns:android="http://schemas.android.com/apk/res/android"
+    android:insetLeft="1240dp"
+    android:insetRight="1240dp"
+    android:insetTop="80dp"
+    android:insetBottom="80dp">
+
+    <bitmap
+        android:src="@drawable/logo_smartlab_mini"
+        android:gravity="center"/>
+
+</inset>
